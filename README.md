@@ -38,3 +38,8 @@ python wave_power_ml_model.py
 ### 4. Planned Extensions
 * **Real Buoy Data Ingestion:** Direct parsing of open Channel Coastal Observatory (CCO) `.csv` / `.nc` buoy time series.
 * **Tidal Stream Velocity & Array Yield:** Integration of harmonic tidal current speed ($U$) and actuator-disk power curves ($P = \frac{1}{2}\rho A C_p U^3$) for UK tidal stream sites (e.g., Morlais).
+  ### Data Sources & Licensing
+* **Wave Buoy Time Series:** Marine Institute (Ireland) M2 Irish Sea Weather Buoy (`53.48°N, 5.425°W`), accessed via `data.gov.ie` under **Creative Commons Attribution 4.0 (CC BY 4.0)**.
+* **Tidal Harmonic Parameters:** Transcribed from UK Hydrographic Office (UKHO) Admiralty Chart 1413 (*Approaches to Holyhead*) for non-commercial scientific analysis.
+* **Site Boundary:** Morlais West Anglesey Demonstration Zone (`35 km²`, `53.297°N, 4.723°W`), The Crown Estate lease polygon via **DataMapWales** (Crown Estate Open Data Licence).
+
